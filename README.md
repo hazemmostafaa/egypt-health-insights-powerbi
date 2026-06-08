@@ -15,6 +15,7 @@ Support data-driven healthcare decisions
 Data Model
 
 The solution was built using a star schema model consisting of:
+
 Fact Tables
 Patients
 Treatments
@@ -63,20 +64,21 @@ DAX
 Data Modeling
 Screenshots
 ## Dashboard Preview
+
 ### Overview
-![Overview](screenshots/overview.jpg)
+![Overview](overview.PNG)
 
 ### Hospital Performance
-![Hospital Performance](screenshots/hospitals.jpg)
+![Hospital Performance](hospitals.PNG)
 
 ### Doctors & Staffing
-![Doctors & Staffing](screenshots/doctors_staffing.jpg)
+![Doctors & Staffing](doctors_staffing.PNG)
 
 ### Patient Outcomes & Demographics
-![Patients](screenshots/patients.jpg)
+![Patients](patients.JPG)
 
 ### Treatment & Financials
-![Treatment & Financials](screenshots/treatments_financials.jpg)
+![Treatment & Financials](treatments_financials.PNG)
 
 ### Trends & Time Analysis
-![Trends](screenshots/trends.jpg)
+![Trends](trends.PNG)

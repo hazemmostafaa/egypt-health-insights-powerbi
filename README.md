@@ -15,7 +15,6 @@ Support data-driven healthcare decisions
 Data Model
 
 The solution was built using a star schema model consisting of:
-
 Fact Tables
 Patients
 Treatments
